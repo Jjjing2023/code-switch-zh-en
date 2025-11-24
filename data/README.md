@@ -1,9 +1,7 @@
 # Data Directory
 
-Add datasets here (not tracked by git). Suggested layout:
-- `raw/` for original downloads (LinCE, SEAME, custom social media).
-- `processed/` for tokenized and cleaned sequences ready for training.
-- `splits/` for train/valid/test fold definitions.
-- `samples/` for tiny toy data to smoke-test the pipeline.
+Add datasets here (not tracked by git). Current placeholders:
+- `knowledge_base.csv`: small bilingual passages for retrieval (header: id,title,language,content).
+- `chroma_db/`: vector index storage (git-ignored except for `.gitkeep`).
 
-Keep any licensing notes or provenance in this folder. Do not commit private or proprietary data.
+For larger experiments, keep provenance and licenses noted here. Do not commit private or proprietary data.

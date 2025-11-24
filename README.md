@@ -1,54 +1,46 @@
-# Code-Switching Detection (English-Chinese)
+# Code-Switch Aware RAG (English–Chinese)
 
-Natural language processing project to detect code-switch boundaries and identify languages in mixed English-Chinese social media text. Focused on token-level labeling with strong boundary accuracy and robustness to noisy, informal writing.
+Lightweight retrieval-augmented generation system for mixed English–Chinese queries. The pipeline uses rule-based code-switch detection, a small bilingual knowledge base, multilingual embeddings for retrieval, and a local/API LLM for generation.
 
 ## Objective
-- Build a neural sequence labeling system that tags each token with its language and flags switch boundaries.
-- Optimize token-level F1 with special attention to minority-language tokens and boundary precision/recall.
+- Build an end-to-end demo that detects code-switching, retrieves bilingual passages, and generates grounded answers.
+- Keep the stack lightweight enough to implement and iterate within ~2 weeks.
 
-## Background
-Code-switching is common in multilingual communities but under-served by standard NLP pipelines. English-Chinese mixing combines different scripts and informal spellings, challenging tokenization, embeddings, and evaluation.
+## Components
+- **Code-switch detection:** Unicode/token rules to tag tokens as `en`, `zh`, or `other`.
+- **Knowledge base:** 50–100 bilingual/code-switched passages stored in `data/knowledge_base.csv`.
+- **Retrieval:** Multilingual sentence embeddings (e.g., paraphrase-multilingual-MiniLM-L12-v2) indexed with ChromaDB.
+- **Generation:** Local or API-hosted LLM consumes query + retrieved passages to respond in the appropriate language mix (placeholder generator stub included).
 
-## Data
-- LinCE benchmark (for baseline comparison; Eng-Es/Eng-Hi).
-- SEAME corpus (Eng-Mandarin transcripts adapted for text).
-- Custom English-Chinese social media sample (Twitter/Reddit) with anonymization and ethical review.
-- Note: No datasets are committed to the repo; add them under `data/` with proper licenses.
+## Workflow
+1) Tokenize and label query tokens (English/Chinese/other).
+2) Embed the full query and retrieve top-k passages from Chroma.
+3) Build a prompt with query + retrieved context.
+4) Generate an answer (currently stubbed; plug in your LLM).
 
-## Technical Approach
-- Preprocessing: mixed-script tokenization, social media normalization (hashtags, mentions, emojis), UTF-8 standardization, drop URLs and numeric-only tokens while keeping linguistic content.
-- Class imbalance: focal/weighted loss, stratified batches by switch patterns, SMOTE-like sequence augmentation, synthetic switch examples at linguistically valid points.
-- Modeling:
-  - Primary: fine-tune mBERT or XLM-RoBERTa with a language-ID head.
-  - Baselines: BiLSTM-CRF with multilingual embeddings; character CNN for script cues.
-  - Ensemble: combine transformer outputs with rule-based script detection for stability.
-- Training: efficient batching for 10K–100K tokens, gradient accumulation for large models, 5-fold stratified cross-validation.
+## Project Layout
+- `data/` bilingual knowledge base and ChromaDB storage (`knowledge_base.csv`, `chroma_db/`).
+- `src/`
+  - `config.py` global paths and model configs.
+  - `data/build_knowledge_base.py` load/save helpers for the KB.
+  - `detection/code_switch.py` rule-based language tagging.
+  - `retrieval/index_builder.py` Chroma index build/query.
+  - `rag/pipeline.py` end-to-end pipeline with placeholder generation.
+  - `ui/cli_demo.py` CLI interface.
+- `scripts/`
+  - `build_kb.py` seed a tiny KB.
+  - `build_index.py` build the Chroma index.
+  - `run_cli_demo.py` run the demo CLI.
+- `requirements.txt` Python dependencies.
 
-## Evaluation
-- Metrics: token-level precision/recall/F1 per language; boundary F1; confusion matrices for error patterns.
-- Ablations: with/without character-level features, different embeddings, augmentation variants.
-- Error analysis: focus on boundary failures and ambiguous tokens.
-
-## Project Layout (planned)
-- `data/` dataset storage (not tracked; see `data/README.md`).
-- `notebooks/` exploratory analysis and prototyping.
-- `src/` core library:
-  - `preprocess/` tokenization and normalization.
-  - `models/` transformer fine-tuning, BiLSTM-CRF, script detector.
-  - `training/` training loops, losses, schedulers.
-  - `eval/` metrics, confusion matrices, error reports.
-- `scripts/` CLI entry points for training/eval/inference.
-- `experiments/` configs and logs for runs.
-
-Current scaffold includes empty folders with `.gitkeep` files and placeholder READMEs; start adding code in `src/` and scripts in `scripts/`.
-
-## Setup
-1) Install Python 3.10+.
-2) Create and activate a virtualenv.
-3) Install dependencies once `requirements.txt` is added (planned: PyTorch, transformers, sentencepiece, sklearn, seqeval, emoji, sacrebleu for eval).
-4) Place or download datasets under `data/` following licensing rules.
+## Quickstart
+1) `python3 -m venv .venv && source .venv/bin/activate`
+2) `pip install -r requirements.txt`
+3) `python scripts/build_kb.py`  # seed KB
+4) `python scripts/build_index.py`  # build Chroma index
+5) `python scripts/run_cli_demo.py "如何申请 OPT？"`  # run the demo
 
 ## Next Steps
-- Add data handling scripts and minimal preprocessing pipeline.
-- Implement baseline BiLSTM-CRF and transformer fine-tuning script.
-- Define experiment configs and logging to track cross-validation results.
+- Swap the placeholder generator in `src/rag/pipeline.py` for a real LLM call.
+- Add a simple UI (Streamlit/web) in `src/ui/`.
+- Expand evaluation with a small set of bilingual test queries and measure retrieval quality. 
