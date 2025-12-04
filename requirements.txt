@@ -1,6 +1,8 @@
 numpy
 pandas
 sentence-transformers
-chromadb
+faiss-cpu
+ollama
+streamlit
 tqdm
 rich

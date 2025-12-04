@@ -1,18 +1,21 @@
 """Helpers to load or build a small bilingual knowledge base for retrieval."""
 
 from pathlib import Path
-from typing import Iterable
+from typing import Iterable, Set
 
 import pandas as pd
 
 
 def load_knowledge_base(csv_path: Path) -> pd.DataFrame:
-    """Load the knowledge base CSV with columns: id,title,language,content."""
+    """Load the knowledge base CSV with required columns: id,title,content.
+
+    Optional columns: language, url, source.
+    """
     if not csv_path.exists():
         raise FileNotFoundError(f"Knowledge base not found at {csv_path}")
     df = pd.read_csv(csv_path)
-    expected_cols = {"id", "title", "language", "content"}
-    missing = expected_cols - set(df.columns)
+    required_cols: Set[str] = {"id", "title", "content"}
+    missing = required_cols - set(df.columns)
     if missing:
         raise ValueError(f"Knowledge base missing columns: {missing}")
     return df

@@ -1,4 +1,4 @@
-id,title,language,content
-1,US OPT application,English,"OPT (Optional Practical Training) lets F-1 students work in the US after graduation. Apply through your school DSO, get an I-20, then file Form I-765 with USCIS."
-2,赴美留学签证流程,Chinese,"申请美国留学签证通常需要I-20表、SEVIS缴费收据、财力证明和面签预约。面签时带齐护照和支持文件。"
-3,中英文混合示例,Mixed,"OPT申请需要先向学校国际办提交材料，然后向USCIS寄送I-765表。记得在grace period内完成。"
+id,title,language,url,content
+1,US OPT application,en,https://example.com/opt,"OPT (Optional Practical Training) lets F-1 students work in the US after graduation. Apply through your school DSO, get an I-20, then file Form I-765 with USCIS."
+2,赴美留学签证流程,zh,https://example.com/visa,"申请美国留学签证通常需要I-20表、SEVIS缴费收据、财力证明和面签预约。面签时带齐护照和支持文件。"
+3,中英文混合示例,mixed,https://example.com/mixed,"OPT申请需要先向学校国际办提交材料，然后向USCIS寄送I-765表。记得在grace period内完成。"

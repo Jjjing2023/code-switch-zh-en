@@ -1,4 +1,4 @@
-"""Build a ChromaDB index from the knowledge base."""
+"""Build a FAISS index from the knowledge base."""
 
 from src.config import DEFAULT_CONFIG
 from src.data.build_knowledge_base import load_knowledge_base
@@ -11,11 +11,11 @@ def main() -> None:
     passages = kb_df.to_dict(orient="records")
     build_index(
         passages=passages,
-        persist_dir=cfg.paths.chroma_db_dir,
-        collection_name="kb",
+        index_path=cfg.paths.faiss_index_path,
+        metadata_path=cfg.paths.metadata_json,
         embedding_model=cfg.retrieval.embedding_model,
     )
-    print(f"Index built at {cfg.paths.chroma_db_dir}")
+    print(f"Index built at {cfg.paths.faiss_index_path}")
 
 
 if __name__ == "__main__":

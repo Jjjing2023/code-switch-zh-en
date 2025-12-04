@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.DS_Store
+data/faiss.index
+data/metadata.json
+data/chroma_db/
+*.log
+*.pyc
