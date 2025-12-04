@@ -1,5 +1,11 @@
 """Build a FAISS index from the knowledge base."""
 
+import os
+
+# Limit threads to reduce chance of BLAS/OpenMP issues on macOS/ARM.
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("MKL_NUM_THREADS", "1")
+
 from src.config import DEFAULT_CONFIG
 from src.data.build_knowledge_base import load_knowledge_base
 from src.retrieval.index_builder import build_index

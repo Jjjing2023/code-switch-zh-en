@@ -4,5 +4,7 @@ __pycache__/
 data/faiss.index
 data/metadata.json
 data/chroma_db/
+models/
+*.ipynb_checkpoints
 *.log
 *.pyc

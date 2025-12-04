@@ -16,7 +16,7 @@ class Paths:
 
 @dataclass
 class RetrievalConfig:
-    embedding_model: str = "Alibaba-NLP/gte-multilingual-base"
+    embedding_model: str = "models/paraphrase-multilingual-MiniLM-L12-v2"
     top_k: int = 3
 
 

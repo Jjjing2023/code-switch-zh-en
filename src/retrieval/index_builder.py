@@ -3,9 +3,9 @@
 from pathlib import Path
 from typing import Dict, List, Tuple
 
-import faiss
 import json
 import numpy as np
+import faiss
 from sentence_transformers import SentenceTransformer
 
 
@@ -22,7 +22,9 @@ def build_index(
     embedding_model: str,
 ) -> None:
     """Encode passages and build a FAISS index with metadata."""
-    model = SentenceTransformer(embedding_model)
+    model = SentenceTransformer(
+        embedding_model, trust_remote_code=True, local_files_only=True, cache_folder=str(Path(embedding_model))
+    )
     texts = [p["content"] for p in passages]
     ids = [str(p["id"]) for p in passages]
 
@@ -69,7 +71,9 @@ def query_index(
 ) -> dict:
     """Query the FAISS index and return docs + metadata + scores."""
     index, metadata = _load_index_and_metadata(index_path, metadata_path)
-    model = SentenceTransformer(embedding_model)
+    model = SentenceTransformer(
+        embedding_model, trust_remote_code=True, local_files_only=True, cache_folder=str(Path(embedding_model))
+    )
     q_embed = model.encode([query], convert_to_numpy=True)
     q_embed = _normalize(q_embed.astype("float32"))
     scores, idxs = index.search(q_embed, top_k)
