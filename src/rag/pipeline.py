@@ -16,7 +16,21 @@ def summarize_segments(segments: List[Tuple[str, str]]) -> str:
     return " | ".join(f"[{lbl}] {txt}" for txt, lbl in segments)
 
 
-def build_prompt(query: str, segments: List[Tuple[str, str]], retrieved: dict) -> str:
+def infer_target_language(segments: List[Tuple[str, str]]) -> str:
+    """Infer dominant language from segments; default to English."""
+    counts = {"en": 0, "zh": 0}
+    for _, lbl in segments:
+        if lbl in counts:
+            counts[lbl] += 1
+    return "English" if counts["en"] >= counts["zh"] else "Chinese"
+
+
+def build_prompt(
+    query: str,
+    segments: List[Tuple[str, str]],
+    retrieved: dict,
+    target_language: str | None = None,
+) -> str:
     """Construct a bilingual-aware prompt with citations."""
     seg_summary = summarize_segments(segments) if segments else "n/a"
     context_lines = []
@@ -30,12 +44,12 @@ def build_prompt(query: str, segments: List[Tuple[str, str]], retrieved: dict) -
         context_lines.append(f"{citation} ({lang}) {title} {url}\n{doc}")
 
     context_block = "\n\n".join(context_lines)
+    target_lang = target_language or infer_target_language(segments)
     prompt = (
         f"User query (code-switched possible): {query}\n"
         f"Detected segments: {seg_summary}\n\n"
         f"Context passages:\n{context_block}\n\n"
-        "Respond concisely using the same language mix the user used. "
-        "Cite supporting passages with [number] markers."
+        f"Respond concisely in {target_lang}. Include [number] citations that match the context passages."
     )
     return prompt
 
@@ -73,7 +87,11 @@ def format_references(retrieved: dict, max_chars: int = 200, show_url: bool = Fa
     return "\n".join(lines)
 
 
-def run_rag(query: str, config: PipelineConfig = DEFAULT_CONFIG) -> Tuple[str, dict]:
+def run_rag(
+    query: str,
+    config: PipelineConfig = DEFAULT_CONFIG,
+    target_language: str | None = None,
+) -> Tuple[str, dict]:
     """End-to-end RAG execution for a single query.
 
     Returns:
@@ -94,7 +112,7 @@ def run_rag(query: str, config: PipelineConfig = DEFAULT_CONFIG) -> Tuple[str, d
         top_k=config.retrieval.top_k,
     )
 
-    prompt = build_prompt(query, segments, results)
+    prompt = build_prompt(query, segments, results, target_language=target_language)
     answer = call_local_llm(prompt, model=config.generation_model)
     console.log("Generated answer")
     return answer, results
