@@ -41,6 +41,14 @@ Lightweight retrieval-augmented generation system for mixed English–Chinese qu
 5) Start your local LLM (e.g., `ollama run qwen2.5`).
 6) `python scripts/run_cli_demo.py "如何申请 OPT？"`  # run the demo
 
+## How to Test Locally (RAG CLI)
+1) Ensure Ollama is running and the model is pulled: `brew services start ollama && ollama pull qwen2.5`.
+2) (Optional) Ingest HK-DOJ TSV into the KB: `PYTHONPATH=. python3 scripts/prepare_hk_doj.py`.
+3) Rebuild the FAISS index (limits threads to avoid BLAS issues): `OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. python3 -X faulthandler scripts/build_index.py`.
+4) Run the CLI demo with retrieval+generation:  
+   `OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. python3 scripts/run_cli_demo.py "如何申请 OPT？"`
+5) Expect a bilingual answer with citations like `[1]` tied to retrieved passages.
+
 ## Next Steps
 - Plug a real local LLM call in `src/rag/pipeline.py` (Ollama/vLLM/llama.cpp).
 - Add a Streamlit UI in `src/ui/` to visualize detection, retrieval, and citations.
