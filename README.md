@@ -25,12 +25,14 @@ Lightweight retrieval-augmented generation system for mixed English–Chinese qu
   - `data/build_knowledge_base.py` load/save helpers for the KB.
   - `detection/code_switch.py` rule-based language tagging.
   - `retrieval/index_builder.py` FAISS index build/query.
-  - `rag/pipeline.py` end-to-end pipeline with Ollama-backed generation stub.
+- `rag/pipeline.py` end-to-end pipeline with Ollama-backed generation stub.
   - `ui/cli_demo.py` CLI interface.
+- `src/ui/streamlit_app.py` Streamlit UI.
 - `scripts/`
   - `build_kb.py` seed a tiny KB.
   - `build_index.py` build the FAISS index.
   - `run_cli_demo.py` run the demo CLI.
+  - `run_streamlit.py` launch the Streamlit UI.
 - `requirements.txt` Python dependencies.
 
 ## Quickstart
@@ -48,6 +50,24 @@ Lightweight retrieval-augmented generation system for mixed English–Chinese qu
 4) Run the CLI demo with retrieval+generation:  
    `OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. python3 scripts/run_cli_demo.py "如何申请 OPT？"`
 5) Expect a bilingual answer with citations like `[1]` tied to retrieved passages.
+
+## How to Test Locally (Streamlit UI)
+1) Ensure Ollama is running and `qwen2.5` is pulled.
+2) Optional: ingest TSV `PYTHONPATH=. python3 scripts/prepare_hk_doj.py` then rebuild index `OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. python3 -X faulthandler scripts/build_index.py`.
+3) Launch UI: `PYTHONPATH=. python3 scripts/run_streamlit.py`
+4) Open the Streamlit URL (printed in terminal), enter a query, and run.
+
+## Sample Queries
+- “如何申请 OPT？需要哪些材料？”
+- “What’s the step-by-step process for an F-1 student to apply for OPT?”
+- “中英文混合：OPT 和 CPT 有什么区别？哪一个可以 full-time 工作？”
+- “赴美留学签证面签要准备什么文件？”
+- “How do I renew campus housing if I missed the spring deadline?”
+- “Does my university health insurance allow waivers if I already have coverage?”
+- “入学前需要哪些疫苗证明？MMR 和 Tdap 要带原件吗？”
+- “How should I structure an English academic paper? Any tips for abstracts and methods?”
+- “What’s the difference between grants, scholarships, and loans in financial aid offers?”
+- “在香港法院中，中文审理的刑事案件有没有上升？”
 
 ## Next Steps
 - Plug a real local LLM call in `src/rag/pipeline.py` (Ollama/vLLM/llama.cpp).

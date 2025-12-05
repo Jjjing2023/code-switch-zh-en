@@ -2,7 +2,7 @@
 
 import argparse
 
-from src.rag.pipeline import run_rag
+from src.rag.pipeline import format_references, run_rag
 
 
 def main() -> None:
@@ -10,9 +10,11 @@ def main() -> None:
     parser.add_argument("query", type=str, help="English/Chinese or mixed query")
     args = parser.parse_args()
 
-    answer = run_rag(args.query)
+    answer, retrieved = run_rag(args.query)
     print("\n=== RAG Response ===")
     print(answer)
+    print("\n=== References ===")
+    print(format_references(retrieved))
 
 
 if __name__ == "__main__":

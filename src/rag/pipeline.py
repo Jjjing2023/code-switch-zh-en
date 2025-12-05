@@ -53,8 +53,33 @@ def call_local_llm(prompt: str, model: str) -> str:
         return f"[Placeholder answer; local LLM unavailable]\n\n{prompt}"
 
 
-def run_rag(query: str, config: PipelineConfig = DEFAULT_CONFIG) -> str:
-    """End-to-end RAG execution for a single query."""
+def format_references(retrieved: dict, max_chars: int = 200, show_url: bool = False) -> str:
+    """Human-readable reference list mapping [n] to title + content snippet (optionally URL)."""
+    docs = retrieved.get("documents", [[]])[0]
+    metas = retrieved.get("metadatas", [[]])[0]
+    lines = []
+    for i, (doc, meta) in enumerate(zip(docs, metas)):
+        num = i + 1
+        title = meta.get("title", "")
+        lang = meta.get("language", "")
+        snippet = doc.replace("\n", " ").strip()
+        if len(snippet) > max_chars:
+            snippet = snippet[:max_chars].rstrip() + "..."
+        if show_url and meta.get("url"):
+            line = f"[{num}] ({lang}) {title} — {snippet} ({meta.get('url')})"
+        else:
+            line = f"[{num}] ({lang}) {title} — {snippet}"
+        lines.append(line)
+    return "\n".join(lines)
+
+
+def run_rag(query: str, config: PipelineConfig = DEFAULT_CONFIG) -> Tuple[str, dict]:
+    """End-to-end RAG execution for a single query.
+
+    Returns:
+        answer: generated text
+        retrieved: dict with documents/metadatas/ids/scores for downstream display
+    """
     console.log("Config", asdict(config))
 
     segments = detect_segments(query.split())
@@ -72,7 +97,7 @@ def run_rag(query: str, config: PipelineConfig = DEFAULT_CONFIG) -> str:
     prompt = build_prompt(query, segments, results)
     answer = call_local_llm(prompt, model=config.generation_model)
     console.log("Generated answer")
-    return answer
+    return answer, results
 
 
-__all__ = ["run_rag"]
+__all__ = ["run_rag", "format_references"]
