@@ -57,6 +57,12 @@ Lightweight retrieval-augmented generation system for mixed English–Chinese qu
 3) Launch UI: `PYTHONPATH=. python3 scripts/run_streamlit.py`
 4) Open the Streamlit URL (printed in terminal), enter a query, and run.
 
+## Evaluation
+- Test set: `data/test_queries.csv` (15 bilingual/mixed queries).
+- Run: `PYTHONPATH=. python3 scripts/evaluate_test_queries.py` (requires Ollama + FAISS index).
+- Output: `data/eval_outputs.csv` with answers, references, and latency stats (mean/p50/p95).
+- Note: Some gaps remain (e.g., insurance waivers, HK crime trend) if KB lacks those passages.
+
 ## Sample Queries
 - “如何申请 OPT？需要哪些材料？”
 - “What’s the step-by-step process for an F-1 student to apply for OPT?”
