@@ -17,12 +17,24 @@ def summarize_segments(segments: List[Tuple[str, str]]) -> str:
 
 
 def infer_target_language(segments: List[Tuple[str, str]]) -> str:
-    """Infer dominant language from segments; default to English."""
+    """Infer dominant language from segments and characters; default to English."""
     counts = {"en": 0, "zh": 0}
-    for _, lbl in segments:
+    cjk_chars = 0
+    latin_chars = 0
+    for txt, lbl in segments:
         if lbl in counts:
             counts[lbl] += 1
-    return "English" if counts["en"] >= counts["zh"] else "Chinese"
+        for ch in txt:
+            if "\u4e00" <= ch <= "\u9fff":
+                cjk_chars += 1
+            elif ch.isalpha():
+                latin_chars += 1
+    # Prefer character majority, then token counts, then default English
+    if cjk_chars > latin_chars:
+        return "Chinese"
+    if latin_chars > cjk_chars:
+        return "English"
+    return "Chinese" if counts["zh"] > counts["en"] else "English"
 
 
 def build_prompt(
