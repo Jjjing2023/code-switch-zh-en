@@ -1,0 +1,94 @@
+id,query,target_language,answer,references,latency_sec
+1,如何申请 OPT？,zh,申请OPT需要先向学校提交材料以获得I-20，然后填写并寄送I-765表给USCIS。注意还有60天的grace period可用来准备离境、转学或变更身份状态。[3][1],"[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
+[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",2.707940101623535
+2,What is the step-by-step process to apply for OPT?,en,"The step-by-step process to apply for OPT is as follows:
+
+1. Get an approval from your Designated School Official (DSO) and receive your I-20.
+2. Fill out Form I-765 and pay the filing fee.
+3. Submit the completed form along with supporting documents to USCIS.
+
+You can find more detailed instructions on the US OPT application [2] and grace period [3] pages provided.","[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
+[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",2.3314921855926514
+3,OPT 和 CPT 有什么区别？,zh,"OPT和CPT都是让学生在学习期间可以工作的方式，但它们之间存在区别：
+
+1. OPT是Optional Practical Training的缩写，可以在毕业后的60天内继续留在美国寻找相关专业的工作机会。[2][3]
+2. CPT是Curricular Practical Training的缩写，是在校学生利用假期或学期内进行的专业实习活动。[number needed]
+
+OPT和CPT的主要区别在于适用对象、时间长度以及目的不同。","[1] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.
+[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
+[3] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。",2.4894630908966064
+4,OPT vs CPT difference for international students,en,"The OPT (Optional Practical Training) and CPT (Curricular Practical Training) programs both allow F-1 students to work in the U.S., but they differ in several aspects:
+
+1. **Eligibility**: CPT is usually done during a student's studies, whereas OPT is typically for after graduation.
+2. **Duration**: CPT limits the number of hours you can work per week and has cumulative time limits (up to 1 year on-campus and up to 3 years off-campus). OPT allows full-time employment for up to 12 months, with an option for a 24-month STEM extension.
+
+For international students looking to work in the U.S., understanding these differences is crucial. [1] provides information on how to apply for OPT, while CPT details are not explicitly covered but can be inferred from the overall context of practical training during studies. For more detailed guidance, you may need to refer to specific resources or consult your school's international student office.
+
+[1][3]","[1] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
+[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",4.281364917755127
+5,赴美留学签证面签需要准备什么？,zh,"赴美留学签证面签需要准备I-20、SEVIS缴费收据和财力证明。[1]
+
+另外，建议预约面签时间并做好相关个人信息的准备。[1]","[1] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。
+[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",1.5864641666412354
+6,What documents do I need for the US student visa interview?,en,"For a US student visa interview, you will need:
+- I-20 form
+- SEVIS缴费收据 (SEVIS fee receipt)
+- Financial proof
+- Appointment confirmation
+
+[1][3]","[1] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。
+[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",1.6860010623931885
+7,How do I renew campus housing if I missed the spring deadline?,en,"If you missed the spring deadline for renewing campus housing, you should contact your university's housing office as soon as possible to inquire about late renewal options or the process for joining the waitlist if applicable. Campus policies can vary, so it’s important to get in touch directly.[3]","[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[2] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.
+[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",2.062474012374878
+8,Does university health insurance allow waivers if I already have coverage?,en,"The provided contexts do not directly address university health insurance or waivers. You would need to consult your specific university's health insurance policy for information on waivers if you already have coverage.[3]
+
+For accurate guidance, contact your university’s Student Health Services or Financial Aid office.[2]","[1] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
+[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[3] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。",1.7235662937164307
+9,入学前需要哪些疫苗证明？,zh,入学前不需要特别的疫苗证明。一般情况下，这属于个人健康记录，具体要求可能因学校而异。建议直接咨询目标学校的国际学生办公室获取准确信息。[3],"[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
+[3] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。",1.4733781814575195
+10,How should I structure an English academic paper?,en,"To structure an English academic paper, you should follow these general steps:
+
+1. Title and Abstract: The title should be concise and informative. The abstract should summarize the main points of your paper.
+
+2. Introduction: Introduce the topic, state the research question or hypothesis, and outline the objectives of your study.
+
+3. Literature Review: Provide a comprehensive review of existing literature related to your topic.
+
+4. Methodology: Describe the methods you used in your research, including participants, procedures, and data analysis techniques.
+
+5. Results: Present the findings from your research.
+
+6. Discussion: Interpret the results, discuss their implications, and compare them with previous studies.
+
+7. Conclusion: Summarize the key points of your paper and suggest areas for future research.
+
+8. References: List all sources cited in your paper following the appropriate academic style guide (e.g., APA, MLA).
+
+This structure will help organize your content coherently [2].","[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
+[3] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。",3.7786362171173096
+11,"What’s the difference between grants, scholarships, and loans?",en,"Grants are typically provided based on financial need or merit and do not have to be repaid. Scholarships may also be awarded for academic achievement,特长或其他标准，但有时也基于经济需求，并不一定需要偿还。Loans require repayment with interest. 
+
+[3]","[1] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。
+[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",1.9711949825286865
+12,The number of 犯罪案件 in Hong Kong courts – is it increasing?,en,"To determine if the number of 犯罪案件 (criminal cases) in Hong Kong courts is increasing, you would need to refer to official statistics from the Hong Kong Judiciary or relevant government reports. As of now, there are no specific references provided in the given context passages [1], [2], and [3] that address this topic. For accurate information, consider checking recent judicial reports or press releases from the Hong Kong Government. [0]","[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[2] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.
+[3] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。",2.221889019012451
+13,在香港法院中，中文审理的刑事案件有没有上升？,zh,这个问题没有直接的相关信息在提供的上下文中，需要查询具体的数据才能回答。[3],"[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[2] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。
+[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",1.1535530090332031
+14,OPT grace period 是多久？,zh,OPT宽限期是60天。[1][3],"[1] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.
+[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",1.329960823059082
+15,Where can I download the Hong Kong DOJ prosecution report?,en,"I'm sorry, but there is no information provided about downloading a Hong Kong DOJ prosecution report in the given context passages [1], [2], or [3]. You may want to check official government websites or relevant databases for such documents. Please ensure you access any governmental reports through authorized and legal channels. [3]","[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
+[3] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。",2.064094066619873

@@ -14,6 +14,13 @@ SAMPLE_ROWS = [
         "content": "OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",
     },
     {
+        "id": 1.1,
+        "title": "OPT grace period",
+        "language": "en",
+        "url": "https://example.com/opt-grace",
+        "content": "Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",
+    },
+    {
         "id": 2,
         "title": "赴美留学签证流程",
         "language": "zh",
