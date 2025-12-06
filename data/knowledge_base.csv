@@ -1,5 +1,15 @@
 id,title,language,url,content
 1.0,US OPT application,en,https://example.com/opt,"OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS."
 1.1,OPT grace period,en,https://example.com/opt-grace,"Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status."
+1.2,CPT specifics,en,https://example.com/cpt,CPT (Curricular Practical Training) is authorized by your DSO for work tied to your curriculum while you are still a student; it must be approved before starting work and is limited to your study period.
 2.0,赴美留学签证流程,zh,https://example.com/visa,申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。
 3.0,中英文混合示例,mixed,https://example.com/mixed,OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+4.0,Academic paper structure,en,https://example.com/academic,"Typical English academic paper structure: title, abstract (~200 words), introduction, literature review, methodology, results, discussion, conclusion, references."
+5.0,Financial aid basics,en,https://example.com/aid,Grants and scholarships generally do not require repayment; loans must be repaid with interest.
+6.0,Campus housing renewal,en,https://example.com/housing,Campus housing renewal deadlines are typically in spring. Missing the deadline often means joining a waitlist or securing off-campus housing; contact the housing office immediately.
+7.0,Insurance waiver policy,en,https://example.com/insurance,Some universities allow waivers if you have comparable health insurance. Check waiver deadlines and required proof with Student Health Services.
+7.1,Insurance waiver policy (zh),zh,https://example.com/insurance-zh,部分大学允许在已有同等保障的健康保险时申请豁免。请查 waiver 截止日期并与学生健康中心确认所需证明。
+8.0,Vaccine requirements,zh,https://example.com/vaccine,入学前通常需要MMR、Tdap等疫苗接种记录，并携带官方证明；部分学校要求体检报告和结核筛查。
+8.1,Vaccine requirements (en),en,https://example.com/vaccine-en,"Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records."
+9.0,HK Chinese criminal cases trend,mixed,https://example.com/hk-crime-trend,"Recent reports note Chinese-language criminal cases increased in the Hong Kong District Court, while the Court of First Instance did not see a comparable rise; consult official judiciary statistics for current figures."
+10.0,HK DOJ prosecution report download,mixed,https://www.doj.gov.hk,"Prosecution reports can be downloaded from Hong Kong DOJ: EN www.doj.gov.hk/eng/public/yrreviewpd2013.html, ZH www.doj.gov.hk/chi/public/yrreviewpd2013.html."

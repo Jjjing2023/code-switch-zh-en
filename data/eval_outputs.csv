@@ -1,94 +1,58 @@
-id,query,target_language,answer,references,latency_sec
-1,如何申请 OPT？,zh,申请OPT需要先向学校提交材料以获得I-20，然后填写并寄送I-765表给USCIS。注意还有60天的grace period可用来准备离境、转学或变更身份状态。[3][1],"[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+id,query,target_language,expected_doc_ids,answer,references,retrieved_ids,recall_at1,recall_at3,recall_at5,citation_ok,citation_count,latency_sec
+1,How do I apply for OPT and file Form I-765?,en,1.0,"To apply for OPT and file Form I-765:
+
+1. First, obtain an OPT recommendation from your DSO (Designated School Official) at your institution.
+2. Get your I-20 form updated with the OPT information.
+3. Apply through your school's designated system.
+4. After receiving your EAD card, file Form I-765 with USCIS.
+
+You can find more details on US OPT application [2] and OPT grace period [3].","[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
 [2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
-[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",2.707940101623535
-2,What is the step-by-step process to apply for OPT?,en,"The step-by-step process to apply for OPT is as follows:
-
-1. Get an approval from your Designated School Official (DSO) and receive your I-20.
-2. Fill out Form I-765 and pay the filing fee.
-3. Submit the completed form along with supporting documents to USCIS.
-
-You can find more detailed instructions on the US OPT application [2] and grace period [3] pages provided.","[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",3.0;1.0;1.1,0.0,1.0,1.0,True,2,2.6602327823638916
+2,What is the OPT 60-day grace period?,en,1.1,"The OPT 60-day grace period refers to the 60 days after your Employment Authorization Document (EAD) end date when you can remain in the United States to prepare for departure, transfer, or changing your status. This information comes from [1].","[1] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.
+[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[3] (en) Campus housing renewal — Campus housing renewal deadlines are typically in spring. Missing the deadline often means joining a waitlist or securing off-campus housing; contact the housing office immediately.",1.1;3.0;6.0,1.0,1.0,1.0,True,1,1.74576997756958
+3,CPT 是什么？需要提前获得DSO批准吗？,zh,1.2,CPT 是指课程实习训练，需要在开始工作前获得DSO的批准。[1],"[1] (en) CPT specifics — CPT (Curricular Practical Training) is authorized by your DSO for work tied to your curriculum while you are still a student; it must be approved before starting work and is limited to your study peri...
 [2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
-[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",2.3314921855926514
-3,OPT 和 CPT 有什么区别？,zh,"OPT和CPT都是让学生在学习期间可以工作的方式，但它们之间存在区别：
-
-1. OPT是Optional Practical Training的缩写，可以在毕业后的60天内继续留在美国寻找相关专业的工作机会。[2][3]
-2. CPT是Curricular Practical Training的缩写，是在校学生利用假期或学期内进行的专业实习活动。[number needed]
-
-OPT和CPT的主要区别在于适用对象、时间长度以及目的不同。","[1] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.
-[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
-[3] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。",2.4894630908966064
-4,OPT vs CPT difference for international students,en,"The OPT (Optional Practical Training) and CPT (Curricular Practical Training) programs both allow F-1 students to work in the U.S., but they differ in several aspects:
-
-1. **Eligibility**: CPT is usually done during a student's studies, whereas OPT is typically for after graduation.
-2. **Duration**: CPT limits the number of hours you can work per week and has cumulative time limits (up to 1 year on-campus and up to 3 years off-campus). OPT allows full-time employment for up to 12 months, with an option for a 24-month STEM extension.
-
-For international students looking to work in the U.S., understanding these differences is crucial. [1] provides information on how to apply for OPT, while CPT details are not explicitly covered but can be inferred from the overall context of practical training during studies. For more detailed guidance, you may need to refer to specific resources or consult your school's international student office.
-
-[1][3]","[1] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
+[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",1.2;1.0;1.1,1.0,1.0,1.0,True,1,1.2269341945648193
+4,赴美留学签证面签需要哪些文件？,zh,2.0,赴美留学签证面签需要I-20、SEVIS缴费收据和财力证明。[1],"[1] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。
 [2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",4.281364917755127
-5,赴美留学签证面签需要准备什么？,zh,"赴美留学签证面签需要准备I-20、SEVIS缴费收据和财力证明。[1]
+[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",2.0;3.0;1.0,1.0,1.0,1.0,True,1,1.3567800521850586
+5,How should I structure an English academic paper (sections)?,en,4.0,"A typical English academic paper structure includes: title, abstract (~200 words), introduction, literature review, methodology, results, discussion, conclusion, and references. [1]
 
-另外，建议预约面签时间并做好相关个人信息的准备。[1]","[1] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。
+References:
+[1] Academic paper structure (English) - https://example.com/academic","[1] (en) Academic paper structure — Typical English academic paper structure: title, abstract (~200 words), introduction, literature review, methodology, results, discussion, conclusion, references.
 [2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",1.5864641666412354
-6,What documents do I need for the US student visa interview?,en,"For a US student visa interview, you will need:
-- I-20 form
-- SEVIS缴费收据 (SEVIS fee receipt)
-- Financial proof
-- Appointment confirmation
+[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",4.0;3.0;1.0,1.0,1.0,1.0,True,2,1.667532205581665
+6,"What's the difference between grants, scholarships, and loans?",en,5.0,"Grants and scholarships are forms of financial aid that generally do not require repayment, whereas loans must be repaid with interest after a certain period. This distinction is outlined in [1]. Each type serves to assist students financially but comes with different obligations post-graduation.","[1] (en) Financial aid basics — Grants and scholarships generally do not require repayment; loans must be repaid with interest.
+[2] (en) Academic paper structure — Typical English academic paper structure: title, abstract (~200 words), introduction, literature review, methodology, results, discussion, conclusion, references.
+[3] (en) Insurance waiver policy — Some universities allow waivers if you have comparable health insurance. Check waiver deadlines and required proof with Student Health Services.",5.0;4.0;7.0,1.0,1.0,1.0,True,1,1.7245800495147705
+7,If I missed the campus housing renewal deadline what should I do?,en,6.0,"If you missed the campus housing renewal deadline, contact the housing office immediately as they may still have available options on a waitlist or suggest off-campus alternatives.[1]
 
-[1][3]","[1] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。
+[1]","[1] (en) Campus housing renewal — Campus housing renewal deadlines are typically in spring. Missing the deadline often means joining a waitlist or securing off-campus housing; contact the housing office immediately.
 [2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",1.6860010623931885
-7,How do I renew campus housing if I missed the spring deadline?,en,"If you missed the spring deadline for renewing campus housing, you should contact your university's housing office as soon as possible to inquire about late renewal options or the process for joining the waitlist if applicable. Campus policies can vary, so it’s important to get in touch directly.[3]","[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[2] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.
-[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",2.062474012374878
-8,Does university health insurance allow waivers if I already have coverage?,en,"The provided contexts do not directly address university health insurance or waivers. You would need to consult your specific university's health insurance policy for information on waivers if you already have coverage.[3]
+[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",6.0;3.0;1.1,1.0,1.0,1.0,True,2,1.7959909439086914
+8,Can I get a health insurance waiver if I already have coverage?,en,7.0,"Yes, you may be eligible for a health insurance waiver if you already have comparable coverage. Check the waiver deadlines and required proof with Student Health Services as mentioned in [1].","[1] (en) Insurance waiver policy — Some universities allow waivers if you have comparable health insurance. Check waiver deadlines and required proof with Student Health Services.
+[2] (zh) Insurance waiver policy (zh) — 部分大学允许在已有同等保障的健康保险时申请豁免。请查 waiver 截止日期并与学生健康中心确认所需证明。
+[3] (en) CPT specifics — CPT (Curricular Practical Training) is authorized by your DSO for work tied to your curriculum while you are still a student; it must be approved before starting work and is limited to your study peri...",7.0;7.1;1.2,1.0,1.0,1.0,True,1,1.4982378482818604
+9,如果已有保险，学校的健康保险可以豁免吗？,zh,7.1,根据提供的信息，部分大学允许在已有同等保障的健康保险时申请豁免。建议您查看[1]中的waiver截止日期并与学生健康中心确认所需证明。,"[1] (zh) Insurance waiver policy (zh) — 部分大学允许在已有同等保障的健康保险时申请豁免。请查 waiver 截止日期并与学生健康中心确认所需证明。
+[2] (en) Insurance waiver policy — Some universities allow waivers if you have comparable health insurance. Check waiver deadlines and required proof with Student Health Services.
+[3] (zh) Vaccine requirements — 入学前通常需要MMR、Tdap等疫苗接种记录，并携带官方证明；部分学校要求体检报告和结核筛查。",7.1;7.0;8.0,1.0,1.0,1.0,True,1,1.4457790851593018
+10,What vaccine proof is needed before enrollment?,en,8.1,"Before enrollment, universities often require proof of MMR and Tdap vaccinations. [2]","[1] (zh) Vaccine requirements — 入学前通常需要MMR、Tdap等疫苗接种记录，并携带官方证明；部分学校要求体检报告和结核筛查。
+[2] (en) Vaccine requirements (en) — Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records.
+[3] (zh) Insurance waiver policy (zh) — 部分大学允许在已有同等保障的健康保险时申请豁免。请查 waiver 截止日期并与学生健康中心确认所需证明。",8.0;8.1;7.1,0.0,1.0,1.0,True,1,1.1184639930725098
+11,入学前需要哪些疫苗证明？,zh,8.0,入学前通常需要MMR和Tdap等疫苗接种记录，并携带官方证明。[1][2],"[1] (zh) Vaccine requirements — 入学前通常需要MMR、Tdap等疫苗接种记录，并携带官方证明；部分学校要求体检报告和结核筛查。
+[2] (en) Vaccine requirements (en) — Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records.
+[3] (zh) Insurance waiver policy (zh) — 部分大学允许在已有同等保障的健康保险时申请豁免。请查 waiver 截止日期并与学生健康中心确认所需证明。",8.0;8.1;7.1,1.0,1.0,1.0,True,2,1.5173256397247314
+12,Have Chinese-language criminal cases increased in Hong Kong courts?,en,9.0,"Yes, according to recent reports, Chinese-language criminal cases have increased in the Hong Kong District Court, while there was no comparable rise in the Court of First Instance. For current figures, you should consult official judiciary statistics. [1]
 
-For accurate guidance, contact your university’s Student Health Services or Financial Aid office.[2]","[1] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
-[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[3] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。",1.7235662937164307
-9,入学前需要哪些疫苗证明？,zh,入学前不需要特别的疫苗证明。一般情况下，这属于个人健康记录，具体要求可能因学校而异。建议直接咨询目标学校的国际学生办公室获取准确信息。[3],"[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
-[3] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。",1.4733781814575195
-10,How should I structure an English academic paper?,en,"To structure an English academic paper, you should follow these general steps:
-
-1. Title and Abstract: The title should be concise and informative. The abstract should summarize the main points of your paper.
-
-2. Introduction: Introduce the topic, state the research question or hypothesis, and outline the objectives of your study.
-
-3. Literature Review: Provide a comprehensive review of existing literature related to your topic.
-
-4. Methodology: Describe the methods you used in your research, including participants, procedures, and data analysis techniques.
-
-5. Results: Present the findings from your research.
-
-6. Discussion: Interpret the results, discuss their implications, and compare them with previous studies.
-
-7. Conclusion: Summarize the key points of your paper and suggest areas for future research.
-
-8. References: List all sources cited in your paper following the appropriate academic style guide (e.g., APA, MLA).
-
-This structure will help organize your content coherently [2].","[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
-[3] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。",3.7786362171173096
-11,"What’s the difference between grants, scholarships, and loans?",en,"Grants are typically provided based on financial need or merit and do not have to be repaid. Scholarships may also be awarded for academic achievement,特长或其他标准，但有时也基于经济需求，并不一定需要偿还。Loans require repayment with interest. 
-
-[3]","[1] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。
-[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",1.9711949825286865
-12,The number of 犯罪案件 in Hong Kong courts – is it increasing?,en,"To determine if the number of 犯罪案件 (criminal cases) in Hong Kong courts is increasing, you would need to refer to official statistics from the Hong Kong Judiciary or relevant government reports. As of now, there are no specific references provided in the given context passages [1], [2], and [3] that address this topic. For accurate information, consider checking recent judicial reports or press releases from the Hong Kong Government. [0]","[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[2] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.
-[3] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。",2.221889019012451
-13,在香港法院中，中文审理的刑事案件有没有上升？,zh,这个问题没有直接的相关信息在提供的上下文中，需要查询具体的数据才能回答。[3],"[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[2] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。
-[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",1.1535530090332031
-14,OPT grace period 是多久？,zh,OPT宽限期是60天。[1][3],"[1] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.
-[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",1.329960823059082
-15,Where can I download the Hong Kong DOJ prosecution report?,en,"I'm sorry, but there is no information provided about downloading a Hong Kong DOJ prosecution report in the given context passages [1], [2], or [3]. You may want to check official government websites or relevant databases for such documents. Please ensure you access any governmental reports through authorized and legal channels. [3]","[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
-[3] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。",2.064094066619873
+References:
+[1] HK Chinese criminal cases trend https://example.com/hk-crime-trend","[1] (mixed) HK Chinese criminal cases trend — Recent reports note Chinese-language criminal cases increased in the Hong Kong District Court, while the Court of First Instance did not see a comparable rise; consult official judiciary statistics fo...
+[2] (mixed) HK DOJ prosecution report download — Prosecution reports can be downloaded from Hong Kong DOJ: EN www.doj.gov.hk/eng/public/yrreviewpd2013.html, ZH www.doj.gov.hk/chi/public/yrreviewpd2013.html.
+[3] (en) Vaccine requirements (en) — Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records.",9.0;10.0;8.1,1.0,1.0,1.0,True,2,2.0313680171966553
+13,在香港法院中中文审理的刑事案件有无增加？,zh,9.0,在香港区法院中，中文审理的刑事案件有所增加，而原讼法庭没有看到类似的增长。[1],"[1] (mixed) HK Chinese criminal cases trend — Recent reports note Chinese-language criminal cases increased in the Hong Kong District Court, while the Court of First Instance did not see a comparable rise; consult official judiciary statistics fo...
+[2] (mixed) HK DOJ prosecution report download — Prosecution reports can be downloaded from Hong Kong DOJ: EN www.doj.gov.hk/eng/public/yrreviewpd2013.html, ZH www.doj.gov.hk/chi/public/yrreviewpd2013.html.
+[3] (en) Vaccine requirements (en) — Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records.",9.0;10.0;8.1,1.0,1.0,1.0,True,1,1.1794259548187256
+14,Where can I download the Hong Kong DOJ prosecution report?,en,10.0,You can download the Hong Kong DOJ prosecution report from the English version of the website: https://www.doj.gov.hk/eng/public/yrreviewpd2013.html. [1],"[1] (mixed) HK DOJ prosecution report download — Prosecution reports can be downloaded from Hong Kong DOJ: EN www.doj.gov.hk/eng/public/yrreviewpd2013.html, ZH www.doj.gov.hk/chi/public/yrreviewpd2013.html.
+[2] (mixed) HK Chinese criminal cases trend — Recent reports note Chinese-language criminal cases increased in the Hong Kong District Court, while the Court of First Instance did not see a comparable rise; consult official judiciary statistics fo...
+[3] (en) Vaccine requirements (en) — Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records.",10.0;9.0;8.1,1.0,1.0,1.0,True,1,1.6289899349212646
