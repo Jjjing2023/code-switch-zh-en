@@ -83,5 +83,10 @@ Lightweight retrieval-augmented generation system for mixed English–Chinese qu
 
 ## Docker
 - Build: `docker build -t code-switch-rag .`
-- Run (with host Ollama available): `docker run --rm -p 8501:8501 code-switch-rag`
+- Run app (expects Ollama at 127.0.0.1:11434): `docker run --rm -p 8501:8501 code-switch-rag`
+- Ollama on host: install/start Ollama on the VM, `ollama pull qwen2.5`, ensure port 11434 is reachable to the app container.
+- Ollama in a sidecar container (example):
+  - `docker run -d --name ollama -p 11434:11434 -v ollama:/root/.ollama ollama/ollama`
+  - `docker exec -it ollama ollama pull qwen2.5`
+  - Then run the app container pointing at the same host (localhost:11434).
 - Entry script downloads the embedding model, builds the KB and FAISS index, runs a smoke eval, then launches Streamlit. Mount a Hugging Face cache if you want to reuse downloads: `-v ~/.cache/huggingface:/root/.cache/huggingface`.
