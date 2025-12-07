@@ -80,3 +80,8 @@ Lightweight retrieval-augmented generation system for mixed English–Chinese qu
 - Add a Streamlit UI in `src/ui/` to visualize detection, retrieval, and citations.
 - Try stronger embeddings (e.g., `BAAI/bge-m3`) or query rewrite for tough mixed queries.
 - Expand evaluation with bilingual queries; report Recall@K and groundedness (e.g., RAGAs). 
+
+## Docker
+- Build: `docker build -t code-switch-rag .`
+- Run (with host Ollama available): `docker run --rm -p 8501:8501 code-switch-rag`
+- Entry script downloads the embedding model, builds the KB and FAISS index, runs a smoke eval, then launches Streamlit. Mount a Hugging Face cache if you want to reuse downloads: `-v ~/.cache/huggingface:/root/.cache/huggingface`.
