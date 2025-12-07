@@ -1,58 +1,59 @@
 id,query,target_language,expected_doc_ids,answer,references,retrieved_ids,recall_at1,recall_at3,recall_at5,citation_ok,citation_count,latency_sec
 1,How do I apply for OPT and file Form I-765?,en,1.0,"To apply for OPT and file Form I-765:
 
-1. First, obtain an OPT recommendation from your DSO (Designated School Official) at your institution.
-2. Get your I-20 form updated with the OPT information.
-3. Apply through your school's designated system.
-4. After receiving your EAD card, file Form I-765 with USCIS.
-
-You can find more details on US OPT application [2] and OPT grace period [3].","[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
-[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",3.0;1.0;1.1,0.0,1.0,1.0,True,2,2.6602327823638916
-2,What is the OPT 60-day grace period?,en,1.1,"The OPT 60-day grace period refers to the 60 days after your Employment Authorization Document (EAD) end date when you can remain in the United States to prepare for departure, transfer, or changing your status. This information comes from [1].","[1] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.
-[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[3] (en) Campus housing renewal — Campus housing renewal deadlines are typically in spring. Missing the deadline often means joining a waitlist or securing off-campus housing; contact the housing office immediately.",1.1;3.0;6.0,1.0,1.0,1.0,True,1,1.74576997756958
-3,CPT 是什么？需要提前获得DSO批准吗？,zh,1.2,CPT 是指课程实习训练，需要在开始工作前获得DSO的批准。[1],"[1] (en) CPT specifics — CPT (Curricular Practical Training) is authorized by your DSO for work tied to your curriculum while you are still a student; it must be approved before starting work and is limited to your study peri...
-[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
-[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",1.2;1.0;1.1,1.0,1.0,1.0,True,1,1.2269341945648193
-4,赴美留学签证面签需要哪些文件？,zh,2.0,赴美留学签证面签需要I-20、SEVIS缴费收据和财力证明。[1],"[1] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。
-[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",2.0;3.0;1.0,1.0,1.0,1.0,True,1,1.3567800521850586
-5,How should I structure an English academic paper (sections)?,en,4.0,"A typical English academic paper structure includes: title, abstract (~200 words), introduction, literature review, methodology, results, discussion, conclusion, and references. [1]
+1. Submit required documents to your school's Designated School Official (DSO) to get an updated I-20.
+2. Your DSO will help you with the OPT application process through their system.
+3. After receiving the OPT approval notice, file Form I-765 with USCIS along with supporting documents.
 
 References:
-[1] Academic paper structure (English) - https://example.com/academic","[1] (en) Academic paper structure — Typical English academic paper structure: title, abstract (~200 words), introduction, literature review, methodology, results, discussion, conclusion, references.
+[2] US OPT application
+[3] OPT grace period","[1] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
+[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",3.0;1.0;1.1,0.0,1.0,1.0,True,2,7.172999858856201
+2,What is the OPT 60-day grace period?,en,1.1,"The OPT 60-day grace period is a 60-day window after your Employment Authorization Document (EAD) end date to prepare for departure, transfer, or changing status. This applies to standard post-completion OPT as mentioned in [1].","[1] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.
 [2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",4.0;3.0;1.0,1.0,1.0,1.0,True,2,1.667532205581665
-6,"What's the difference between grants, scholarships, and loans?",en,5.0,"Grants and scholarships are forms of financial aid that generally do not require repayment, whereas loans must be repaid with interest after a certain period. This distinction is outlined in [1]. Each type serves to assist students financially but comes with different obligations post-graduation.","[1] (en) Financial aid basics — Grants and scholarships generally do not require repayment; loans must be repaid with interest.
-[2] (en) Academic paper structure — Typical English academic paper structure: title, abstract (~200 words), introduction, literature review, methodology, results, discussion, conclusion, references.
-[3] (en) Insurance waiver policy — Some universities allow waivers if you have comparable health insurance. Check waiver deadlines and required proof with Student Health Services.",5.0;4.0;7.0,1.0,1.0,1.0,True,1,1.7245800495147705
-7,If I missed the campus housing renewal deadline what should I do?,en,6.0,"If you missed the campus housing renewal deadline, contact the housing office immediately as they may still have available options on a waitlist or suggest off-campus alternatives.[1]
+[3] (en) Campus housing renewal — Campus housing renewal deadlines are typically in spring. Missing the deadline often means joining a waitlist or securing off-campus housing; contact the housing office immediately.",1.1;3.0;6.0,1.0,1.0,1.0,True,1,2.0654211044311523
+3,CPT 是什么？需要提前获得DSO批准吗？,zh,1.2,CPT是课程相关实习培训，必须在开始工作前获得DSO的批准。[1],"[1] (en) CPT specifics — CPT (Curricular Practical Training) is authorized by your DSO for work tied to your curriculum while you are still a student; it must be approved before starting work and is limited to your study peri...
+[2] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.
+[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",1.2;1.0;1.1,1.0,1.0,1.0,True,1,1.3798630237579346
+4,赴美留学签证面签需要哪些文件？,zh,2.0,赴美留学签证面签需要I-20、SEVIS缴费收据、财力证明和面签预约。[1],"[1] (zh) 赴美留学签证流程 — 申请美国留学签证需要I-20、SEVIS缴费收据、财力证明和面签预约。
+[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",2.0;3.0;1.0,1.0,1.0,1.0,True,1,1.6356420516967773
+5,How should I structure an English academic paper (sections)?,en,4.0,"A typical English academic paper structure includes: title, abstract (~200 words), introduction, literature review, methodology, results, discussion, conclusion, and references.[1]
 
-[1]","[1] (en) Campus housing renewal — Campus housing renewal deadlines are typically in spring. Missing the deadline often means joining a waitlist or securing off-campus housing; contact the housing office immediately.
+References:
+[1] Academic paper structure https://example.com/academic","[1] (en) Academic paper structure — Typical English academic paper structure: title, abstract (~200 words), introduction, literature review, methodology, results, discussion, conclusion, references.
 [2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
-[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",6.0;3.0;1.1,1.0,1.0,1.0,True,2,1.7959909439086914
-8,Can I get a health insurance waiver if I already have coverage?,en,7.0,"Yes, you may be eligible for a health insurance waiver if you already have comparable coverage. Check the waiver deadlines and required proof with Student Health Services as mentioned in [1].","[1] (en) Insurance waiver policy — Some universities allow waivers if you have comparable health insurance. Check waiver deadlines and required proof with Student Health Services.
+[3] (en) US OPT application — OPT lets F-1 students work after graduation. Apply via DSO, get I-20, file Form I-765 with USCIS.",4.0;3.0;1.0,1.0,1.0,1.0,True,2,1.7783961296081543
+6,"What's the difference between grants, scholarships, and loans?",en,5.0,"Grants and scholarships are forms of financial aid that do not require repayment, while loans must be repaid with interest after a certain period.[1]
+
+[1] Financial aid basics https://example.com/aid","[1] (en) Financial aid basics — Grants and scholarships generally do not require repayment; loans must be repaid with interest.
+[2] (en) Academic paper structure — Typical English academic paper structure: title, abstract (~200 words), introduction, literature review, methodology, results, discussion, conclusion, references.
+[3] (en) Insurance waiver policy — Some universities allow waivers if you have comparable health insurance. Check waiver deadlines and required proof with Student Health Services.",5.0;4.0;7.0,1.0,1.0,1.0,True,2,1.768022060394287
+7,If I missed the campus housing renewal deadline what should I do?,en,6.0,"If you missed the campus housing renewal deadline, contact the housing office immediately as they often have a waitlist and may still be able to secure housing for you. Refer to [1] for more details.","[1] (en) Campus housing renewal — Campus housing renewal deadlines are typically in spring. Missing the deadline often means joining a waitlist or securing off-campus housing; contact the housing office immediately.
+[2] (mixed) 中英文混合示例 — OPT申请需要先向学校提交材料，然后向USCIS寄送I-765表，注意grace period。
+[3] (en) OPT grace period — Standard post-completion OPT allows a 60-day grace period after your EAD end date to prepare to depart, transfer, or change status.",6.0;3.0;1.1,1.0,1.0,1.0,True,1,1.9213969707489014
+8,Can I get a health insurance waiver if I already have coverage?,en,7.0,"Yes, you may be eligible for a health insurance waiver if you already have comparable coverage. Check with Student Health Services for waiver deadlines and required proof. [1][2]","[1] (en) Insurance waiver policy — Some universities allow waivers if you have comparable health insurance. Check waiver deadlines and required proof with Student Health Services.
 [2] (zh) Insurance waiver policy (zh) — 部分大学允许在已有同等保障的健康保险时申请豁免。请查 waiver 截止日期并与学生健康中心确认所需证明。
-[3] (en) CPT specifics — CPT (Curricular Practical Training) is authorized by your DSO for work tied to your curriculum while you are still a student; it must be approved before starting work and is limited to your study peri...",7.0;7.1;1.2,1.0,1.0,1.0,True,1,1.4982378482818604
-9,如果已有保险，学校的健康保险可以豁免吗？,zh,7.1,根据提供的信息，部分大学允许在已有同等保障的健康保险时申请豁免。建议您查看[1]中的waiver截止日期并与学生健康中心确认所需证明。,"[1] (zh) Insurance waiver policy (zh) — 部分大学允许在已有同等保障的健康保险时申请豁免。请查 waiver 截止日期并与学生健康中心确认所需证明。
+[3] (en) CPT specifics — CPT (Curricular Practical Training) is authorized by your DSO for work tied to your curriculum while you are still a student; it must be approved before starting work and is limited to your study peri...",7.0;7.1;1.2,1.0,1.0,1.0,True,2,1.5582590103149414
+9,如果已有保险，学校的健康保险可以豁免吗？,zh,7.1,根据部分大学的规定，在已有同等保障的健康保险时可以申请豁免学校的健康保险。建议您查看[1]中的waiver截止日期，并与学生健康中心确认所需证明材料。,"[1] (zh) Insurance waiver policy (zh) — 部分大学允许在已有同等保障的健康保险时申请豁免。请查 waiver 截止日期并与学生健康中心确认所需证明。
 [2] (en) Insurance waiver policy — Some universities allow waivers if you have comparable health insurance. Check waiver deadlines and required proof with Student Health Services.
-[3] (zh) Vaccine requirements — 入学前通常需要MMR、Tdap等疫苗接种记录，并携带官方证明；部分学校要求体检报告和结核筛查。",7.1;7.0;8.0,1.0,1.0,1.0,True,1,1.4457790851593018
-10,What vaccine proof is needed before enrollment?,en,8.1,"Before enrollment, universities often require proof of MMR and Tdap vaccinations. [2]","[1] (zh) Vaccine requirements — 入学前通常需要MMR、Tdap等疫苗接种记录，并携带官方证明；部分学校要求体检报告和结核筛查。
+[3] (zh) Vaccine requirements — 入学前通常需要MMR、Tdap等疫苗接种记录，并携带官方证明；部分学校要求体检报告和结核筛查。",7.1;7.0;8.0,1.0,1.0,1.0,True,1,1.5929760932922363
+10,What vaccine proof is needed before enrollment?,en,8.1,"Before enrollment, universities often require proof of MMR and Tdap vaccinations [2]. Please refer to the detailed requirements on the provided link for more information.","[1] (zh) Vaccine requirements — 入学前通常需要MMR、Tdap等疫苗接种记录，并携带官方证明；部分学校要求体检报告和结核筛查。
 [2] (en) Vaccine requirements (en) — Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records.
-[3] (zh) Insurance waiver policy (zh) — 部分大学允许在已有同等保障的健康保险时申请豁免。请查 waiver 截止日期并与学生健康中心确认所需证明。",8.0;8.1;7.1,0.0,1.0,1.0,True,1,1.1184639930725098
-11,入学前需要哪些疫苗证明？,zh,8.0,入学前通常需要MMR和Tdap等疫苗接种记录，并携带官方证明。[1][2],"[1] (zh) Vaccine requirements — 入学前通常需要MMR、Tdap等疫苗接种记录，并携带官方证明；部分学校要求体检报告和结核筛查。
+[3] (zh) Insurance waiver policy (zh) — 部分大学允许在已有同等保障的健康保险时申请豁免。请查 waiver 截止日期并与学生健康中心确认所需证明。",8.0;8.1;7.1,0.0,1.0,1.0,True,1,1.45296311378479
+11,入学前需要哪些疫苗证明？,zh,8.0,入学前通常需要MMR、Tdap等疫苗接种记录，并携带官方证明。[1][2],"[1] (zh) Vaccine requirements — 入学前通常需要MMR、Tdap等疫苗接种记录，并携带官方证明；部分学校要求体检报告和结核筛查。
 [2] (en) Vaccine requirements (en) — Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records.
-[3] (zh) Insurance waiver policy (zh) — 部分大学允许在已有同等保障的健康保险时申请豁免。请查 waiver 截止日期并与学生健康中心确认所需证明。",8.0;8.1;7.1,1.0,1.0,1.0,True,2,1.5173256397247314
-12,Have Chinese-language criminal cases increased in Hong Kong courts?,en,9.0,"Yes, according to recent reports, Chinese-language criminal cases have increased in the Hong Kong District Court, while there was no comparable rise in the Court of First Instance. For current figures, you should consult official judiciary statistics. [1]
+[3] (zh) Insurance waiver policy (zh) — 部分大学允许在已有同等保障的健康保险时申请豁免。请查 waiver 截止日期并与学生健康中心确认所需证明。",8.0;8.1;7.1,1.0,1.0,1.0,True,2,1.5090181827545166
+12,Have Chinese-language criminal cases increased in Hong Kong courts?,en,9.0,"Yes, according to recent reports, Chinese-language criminal cases have increased in the Hong Kong District Court, while there was no comparable rise in the Court of First Instance. For current figures, you can consult official judiciary statistics. [1]
 
 References:
 [1] HK Chinese criminal cases trend https://example.com/hk-crime-trend","[1] (mixed) HK Chinese criminal cases trend — Recent reports note Chinese-language criminal cases increased in the Hong Kong District Court, while the Court of First Instance did not see a comparable rise; consult official judiciary statistics fo...
 [2] (mixed) HK DOJ prosecution report download — Prosecution reports can be downloaded from Hong Kong DOJ: EN www.doj.gov.hk/eng/public/yrreviewpd2013.html, ZH www.doj.gov.hk/chi/public/yrreviewpd2013.html.
-[3] (en) Vaccine requirements (en) — Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records.",9.0;10.0;8.1,1.0,1.0,1.0,True,2,2.0313680171966553
-13,在香港法院中中文审理的刑事案件有无增加？,zh,9.0,在香港区法院中，中文审理的刑事案件有所增加，而原讼法庭没有看到类似的增长。[1],"[1] (mixed) HK Chinese criminal cases trend — Recent reports note Chinese-language criminal cases increased in the Hong Kong District Court, while the Court of First Instance did not see a comparable rise; consult official judiciary statistics fo...
+[3] (en) Vaccine requirements (en) — Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records.",9.0;10.0;8.1,1.0,1.0,1.0,True,2,2.153787851333618
+13,在香港法院中中文审理的刑事案件有无增加？,zh,9.0,在香港区法院中，中文审理的刑事案件有所增加，而原讼法庭则没有看到相似的增长。[1],"[1] (mixed) HK Chinese criminal cases trend — Recent reports note Chinese-language criminal cases increased in the Hong Kong District Court, while the Court of First Instance did not see a comparable rise; consult official judiciary statistics fo...
 [2] (mixed) HK DOJ prosecution report download — Prosecution reports can be downloaded from Hong Kong DOJ: EN www.doj.gov.hk/eng/public/yrreviewpd2013.html, ZH www.doj.gov.hk/chi/public/yrreviewpd2013.html.
-[3] (en) Vaccine requirements (en) — Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records.",9.0;10.0;8.1,1.0,1.0,1.0,True,1,1.1794259548187256
-14,Where can I download the Hong Kong DOJ prosecution report?,en,10.0,You can download the Hong Kong DOJ prosecution report from the English version of the website: https://www.doj.gov.hk/eng/public/yrreviewpd2013.html. [1],"[1] (mixed) HK DOJ prosecution report download — Prosecution reports can be downloaded from Hong Kong DOJ: EN www.doj.gov.hk/eng/public/yrreviewpd2013.html, ZH www.doj.gov.hk/chi/public/yrreviewpd2013.html.
+[3] (en) Vaccine requirements (en) — Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records.",9.0;10.0;8.1,1.0,1.0,1.0,True,1,1.3594028949737549
+14,Where can I download the Hong Kong DOJ prosecution report?,en,10.0,You can download the Hong Kong DOJ prosecution report from their official website: [1] https://www.doj.gov.hk/eng/public/yrreviewpd2013.html for English version and [1] https://www.doj.gov.hk/chi/public/yrreviewpd2013.html for Chinese version.,"[1] (mixed) HK DOJ prosecution report download — Prosecution reports can be downloaded from Hong Kong DOJ: EN www.doj.gov.hk/eng/public/yrreviewpd2013.html, ZH www.doj.gov.hk/chi/public/yrreviewpd2013.html.
 [2] (mixed) HK Chinese criminal cases trend — Recent reports note Chinese-language criminal cases increased in the Hong Kong District Court, while the Court of First Instance did not see a comparable rise; consult official judiciary statistics fo...
-[3] (en) Vaccine requirements (en) — Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records.",10.0;9.0;8.1,1.0,1.0,1.0,True,1,1.6289899349212646
+[3] (en) Vaccine requirements (en) — Before enrollment, universities often require proof of MMR and Tdap vaccinations and may require TB screening; bring official records.",10.0;9.0;8.1,1.0,1.0,1.0,True,2,2.2980258464813232

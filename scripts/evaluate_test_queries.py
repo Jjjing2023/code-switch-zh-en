@@ -39,6 +39,7 @@ def main() -> None:
     results = []
     latencies = []
     rec1_list, rec3_list, rec5_list = [], [], []
+    hit3_list = []
     citation_ok_list = []
 
     for row in df.itertuples(index=False):
@@ -85,6 +86,7 @@ def main() -> None:
             rec1_list.append(r1)
             rec3_list.append(r3)
             rec5_list.append(r5)
+            hit3_list.append(r3 > 0)
         citation_ok_list.append(citation_ok)
         latencies.append(elapsed)
         print(f"[{row.id}] {query} ({elapsed:.2f}s) | R@1 {r1} R@3 {r3}")
@@ -102,6 +104,7 @@ def main() -> None:
         print(
             f"Recall@1 mean {np.mean(rec1_list):.2f} | Recall@3 mean {np.mean(rec3_list):.2f} | Recall@5 mean {np.mean(rec5_list):.2f}"
         )
+        print(f"Hit@3 (any expected in top-3): {np.mean(hit3_list)*100:.1f}%")
     if citation_ok_list:
         print(f"Citation OK rate: {np.mean(citation_ok_list)*100:.1f}%")
 
